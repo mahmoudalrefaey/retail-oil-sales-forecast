@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white" alt="Python 3.13">
   <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/LLM-Groq%20gpt--oss--120b-F55036" alt="Groq">
+  <img src="https://img.shields.io/badge/LLM-Groq%20gpt--oss-F55036" alt="LLM: Groq gpt-oss">
   <img src="https://img.shields.io/badge/tests-34%20passing-2ea44f?logo=pytest&logoColor=white" alt="34 tests passing">
   <img src="https://img.shields.io/badge/data-synthetic-lightgrey" alt="synthetic data">
 </p>
