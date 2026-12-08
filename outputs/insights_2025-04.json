@@ -1,0 +1,23 @@
+{
+  "period": "2025-04",
+  "city": null,
+  "insights": [
+    "In 2025-04 the stores in all cities sold 12,848 units, +3.0% compared with 2025-03.",
+    "The best-selling SKU was NAJMA-CANOLA-3L with 2,363 units, and the weakest SKU was NOUR-VEGETABLE-3L with 1,558 units.",
+    "RIYADH sold the most of any city, with 4,157 units.",
+    "14 of the 72 store-SKU rows (19.4%) were on promotion this month.",
+    "Revenue from rows with a known price was 388,238.",
+    "Store-SKU rows that sold nothing: 1.",
+    "Store feedback from JEDDAH mentions: \"Some customers said the 3L pack was hard to carry.\" [N004]. This is one unverified note, not an explanation of the sales numbers."
+  ],
+  "limitations": [
+    "The data is synthetic and was made for this exercise, so it says nothing about a real business.",
+    "Store feedback is anecdotal and unverified. It's quoted as what someone said, not as a measured result.",
+    "These numbers show what happened, not why. A change next to a promotion or a feedback note doesn't prove one caused the other.",
+    "A zero-sale row could be a stockout, but there's no stock data to confirm it."
+  ],
+  "source_ids": [
+    "N004"
+  ],
+  "written_by": "llm"
+}

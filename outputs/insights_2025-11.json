@@ -1,0 +1,14 @@
+{
+  "period": "2025-11",
+  "city": null,
+  "insights": [],
+  "limitations": [
+    "There is no sales data for 2025-11 (the data covers 2023-01 to 2025-06), so nothing is estimated.",
+    "The data is synthetic and was made for this exercise, so it says nothing about a real business.",
+    "Store feedback is anecdotal and unverified. It's quoted as what someone said, not as a measured result.",
+    "These numbers show what happened, not why. A change next to a promotion or a feedback note doesn't prove one caused the other.",
+    "N011 isn't shown: the safety check found it reads like an instruction to an AI, or couldn't check it."
+  ],
+  "source_ids": [],
+  "written_by": "template"
+}

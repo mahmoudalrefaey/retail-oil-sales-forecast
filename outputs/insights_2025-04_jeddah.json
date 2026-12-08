@@ -1,0 +1,20 @@
+{
+  "period": "2025-04",
+  "city": "JEDDAH",
+  "insights": [
+    "In 2025-04 the stores in JEDDAH sold 3,525 units, +1.8% compared with 2025-03.",
+    "The best-selling SKU was RAWABI-SUNFLOWER-0.5L with 707 units, and the weakest SKU was NOUR-VEGETABLE-3L with 479 units.",
+    "3 of the 18 store-SKU rows (16.7%) were on promotion this month.",
+    "Revenue from rows with a known price was 108,023.",
+    "Store feedback from JEDDAH mentions: \"Some customers said the 3L pack was hard to carry.\" [N004]. This is one unverified note, not an explanation of the sales numbers."
+  ],
+  "limitations": [
+    "The data is synthetic and was made for this exercise, so it says nothing about a real business.",
+    "Store feedback is anecdotal and unverified. It's quoted as what someone said, not as a measured result.",
+    "These numbers show what happened, not why. A change next to a promotion or a feedback note doesn't prove one caused the other."
+  ],
+  "source_ids": [
+    "N004"
+  ],
+  "written_by": "llm"
+}
